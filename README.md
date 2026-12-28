@@ -6,7 +6,7 @@ A small Maya window for common joint, control curve and renaming tasks.
 
 | File | Purpose |
 | --- | --- |
-| `tools_window.py` | The window |
+| `window.py` | The window |
 | `tools.py` | The rigging tools |
 | `curves.py` | Saves curves to the shape library and creates them from it |
 | `*.json` | Library shapes (`circle`, `square`, `single_arrow`, `wing_arrow`) |
@@ -28,7 +28,7 @@ Run this in a Python tab of the Script Editor:
 
 ```python
 import tools_window
-tools_window.show()
+window.show()
 ```
 
 Select your objects, choose an **Operation**, fill in any inputs and click **Run**. To make a shelf button, save those two lines to the shelf as a Python script.
